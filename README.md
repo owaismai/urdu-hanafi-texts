@@ -9,7 +9,7 @@ except the removal of repeated text.
 
 | Book | Author | Died | Pages here | How the text was made |
 |---|---|---|---|---|
-| [Bayan al-Qur'an (Urdu)](books/bayan-quran/) بیان القرآن | Ashraf Ali Thanwi | 1943 | 81 | typed text (equranlibrary.com) |
+| [Bayan al-Qur'an (Urdu)](books/bayan-quran/) بیان القرآن | Ashraf Ali Thanwi | 1943 | 2569 | typed text (equranlibrary.com) |
 
 ## Layout
 
