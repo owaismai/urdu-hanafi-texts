@@ -10,6 +10,8 @@ except the removal of repeated text.
 | Book | Author | Died | Pages here | How the text was made |
 |---|---|---|---|---|
 | [Bayan al-Qur'an (Urdu)](books/bayan-quran/) بیان القرآن | Ashraf Ali Thanwi | 1943 | 2569 | typed text (equranlibrary.com) |
+| [Tafsir-e-Usmani (Urdu)](books/tafsir-usmani/) تفسیر عثمانی | Shabbir Ahmad Usmani | 1949 | 1319 | typed text (equranlibrary.com) |
+| [Imdad al-Fatawa](books/imdad-fatawa/) امداد الفتاویٰ | Ashraf Ali Thanwi | 1943 | 3 | OCR of the archive.org scans |
 
 ## Layout
 
