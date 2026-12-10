@@ -11,6 +11,7 @@ except the removal of repeated text.
 |---|---|---|---|---|
 | [Bayan al-Qur'an (Urdu)](books/bayan-quran/) بیان القرآن | Ashraf Ali Thanwi | 1943 | 2569 | typed text (equranlibrary.com) |
 | [Tafsir-e-Usmani (Urdu)](books/tafsir-usmani/) تفسیر عثمانی | Shabbir Ahmad Usmani | 1949 | 5094 | typed text (equranlibrary.com) |
+| [Tafsir Haqqani (Urdu)](books/tafsir-haqqani/) تفسیر حقانی | Abdul Haq Haqqani Dehlawi | 1917 | 772 | typed text (equranlibrary.com) |
 | [Imdad al-Fatawa](books/imdad-fatawa/) امداد الفتاویٰ | Ashraf Ali Thanwi | 1943 | 3 | OCR of the archive.org scans |
 
 ## Layout
@@ -26,4 +27,4 @@ Books marked *OCR* were read from scans on archive.org by a local vision model (
 Tesseract. Most words are right; some are not. Every page links to its scan page. Corrections are welcome as pull
 requests: please quote the scan page you checked.
 
-Updated 2026-12-09 UTC. More pages are added as the scans are read.
+Updated 2026-12-10 UTC. More pages are added as the scans are read.
