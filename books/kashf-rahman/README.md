@@ -3,7 +3,7 @@
 - Author: Ahmad Saeed Dehlawi, died 1378 AH / 1959 CE
 - Source: https://www.equranlibrary.com/tafseer/kashfurrahman
 - Text: typed text from the source site
-- Pages here: 2722
+- Pages here: 6002
 
 > Typed text taken from equranlibrary.com, one entry per ayah, with a link to the page it came from. Where the commentary covers several ayat it is given once, under the first of them.
 
@@ -34,4 +34,92 @@
 - [Surah 23: Al-Mu'minun](023-al-muminun.md): 118 pages
 - [Surah 24: An-Nur](024-an-nur.md): 64 pages
 - [Surah 25: Al-Furqan](025-al-furqan.md): 77 pages
-- [Surah 26: Ash-Shu'ara'](026-ash-shuara.md): 20 pages
+- [Surah 26: Ash-Shu'ara'](026-ash-shuara.md): 227 pages
+- [Surah 27: An-Naml](027-an-naml.md): 92 pages
+- [Surah 28: Al-Qasas](028-al-qasas.md): 88 pages
+- [Surah 29: Al-'Ankabut](029-al-ankabut.md): 69 pages
+- [Surah 30: Ar-Rum](030-ar-rum.md): 59 pages
+- [Surah 31: Luqman](031-luqman.md): 34 pages
+- [Surah 32: As-Sajdah](032-as-sajdah.md): 30 pages
+- [Surah 33: Al-Ahzab](033-al-ahzab.md): 73 pages
+- [Surah 34: Saba'](034-saba.md): 54 pages
+- [Surah 35: Fatir](035-fatir.md): 45 pages
+- [Surah 36: Ya-Sin](036-ya-sin.md): 83 pages
+- [Surah 37: As-Saffat](037-as-saffat.md): 181 pages
+- [Surah 38: Sad](038-sad.md): 88 pages
+- [Surah 39: Az-Zumar](039-az-zumar.md): 75 pages
+- [Surah 40: Ghafir](040-ghafir.md): 85 pages
+- [Surah 41: Fussilat](041-fussilat.md): 54 pages
+- [Surah 42: Ash-Shura](042-ash-shura.md): 53 pages
+- [Surah 43: Az-Zukhruf](043-az-zukhruf.md): 89 pages
+- [Surah 44: Ad-Dukhan](044-ad-dukhan.md): 59 pages
+- [Surah 45: Al-Jathiyah](045-al-jathiyah.md): 37 pages
+- [Surah 46: Al-Ahqaf](046-al-ahqaf.md): 35 pages
+- [Surah 47: Muhammad](047-muhammad.md): 38 pages
+- [Surah 48: Al-Fath](048-al-fath.md): 29 pages
+- [Surah 49: Al-Hujurat](049-al-hujurat.md): 18 pages
+- [Surah 50: Qaf](050-qaf.md): 45 pages
+- [Surah 51: Adh-Dhariyat](051-adh-dhariyat.md): 60 pages
+- [Surah 52: At-Tur](052-at-tur.md): 49 pages
+- [Surah 53: An-Najm](053-an-najm.md): 62 pages
+- [Surah 54: Al-Qamar](054-al-qamar.md): 55 pages
+- [Surah 55: Ar-Rahman](055-ar-rahman.md): 78 pages
+- [Surah 56: Al-Waqi'ah](056-al-waqiah.md): 96 pages
+- [Surah 57: Al-Hadid](057-al-hadid.md): 29 pages
+- [Surah 58: Al-Mujadilah](058-al-mujadilah.md): 22 pages
+- [Surah 59: Al-Hashr](059-al-hashr.md): 24 pages
+- [Surah 60: Al-Mumtahanah](060-al-mumtahanah.md): 13 pages
+- [Surah 61: As-Saff](061-as-saff.md): 13 pages
+- [Surah 62: Al-Jumu'ah](062-al-jumuah.md): 11 pages
+- [Surah 63: Al-Munafiqun](063-al-munafiqun.md): 11 pages
+- [Surah 64: At-Taghabun](064-at-taghabun.md): 18 pages
+- [Surah 65: At-Talaq](065-at-talaq.md): 12 pages
+- [Surah 66: At-Tahrim](066-at-tahrim.md): 12 pages
+- [Surah 67: Al-Mulk](067-al-mulk.md): 30 pages
+- [Surah 68: Al-Qalam](068-al-qalam.md): 52 pages
+- [Surah 69: Al-Haqqah](069-al-haqqah.md): 52 pages
+- [Surah 70: Al-Ma'arij](070-al-maarij.md): 44 pages
+- [Surah 71: Nuh](071-nuh.md): 28 pages
+- [Surah 72: Al-Jinn](072-al-jinn.md): 28 pages
+- [Surah 73: Al-Muzzammil](073-al-muzzammil.md): 20 pages
+- [Surah 74: Al-Muddaththir](074-al-muddaththir.md): 56 pages
+- [Surah 75: Al-Qiyamah](075-al-qiyamah.md): 40 pages
+- [Surah 76: Al-Insan](076-al-insan.md): 31 pages
+- [Surah 77: Al-Mursalat](077-al-mursalat.md): 50 pages
+- [Surah 78: An-Naba'](078-an-naba.md): 40 pages
+- [Surah 79: An-Nazi'at](079-an-naziat.md): 46 pages
+- [Surah 80: 'Abasa](080-abasa.md): 42 pages
+- [Surah 81: At-Takwir](081-at-takwir.md): 29 pages
+- [Surah 82: Al-Infitar](082-al-infitar.md): 19 pages
+- [Surah 83: Al-Mutaffifin](083-al-mutaffifin.md): 36 pages
+- [Surah 84: Al-Inshiqaq](084-al-inshiqaq.md): 25 pages
+- [Surah 85: Al-Buruj](085-al-buruj.md): 22 pages
+- [Surah 86: At-Tariq](086-at-tariq.md): 17 pages
+- [Surah 87: Al-A'la](087-al-ala.md): 19 pages
+- [Surah 88: Al-Ghashiyah](088-al-ghashiyah.md): 26 pages
+- [Surah 89: Al-Fajr](089-al-fajr.md): 30 pages
+- [Surah 90: Al-Balad](090-al-balad.md): 20 pages
+- [Surah 91: Ash-Shams](091-ash-shams.md): 15 pages
+- [Surah 92: Al-Layl](092-al-layl.md): 21 pages
+- [Surah 93: Ad-Duha](093-ad-duha.md): 11 pages
+- [Surah 94: Ash-Sharh](094-ash-sharh.md): 8 pages
+- [Surah 95: At-Tin](095-at-tin.md): 8 pages
+- [Surah 96: Al-'Alaq](096-al-alaq.md): 19 pages
+- [Surah 97: Al-Qadr](097-al-qadr.md): 5 pages
+- [Surah 98: Al-Bayyinah](098-al-bayyinah.md): 8 pages
+- [Surah 99: Az-Zalzalah](099-az-zalzalah.md): 8 pages
+- [Surah 100: Al-'Adiyat](100-al-adiyat.md): 11 pages
+- [Surah 101: Al-Qari'ah](101-al-qariah.md): 11 pages
+- [Surah 102: At-Takathur](102-at-takathur.md): 8 pages
+- [Surah 103: Al-'Asr](103-al-asr.md): 3 pages
+- [Surah 104: Al-Humazah](104-al-humazah.md): 9 pages
+- [Surah 105: Al-Fil](105-al-fil.md): 5 pages
+- [Surah 106: Quraysh](106-quraysh.md): 4 pages
+- [Surah 107: Al-Ma'un](107-al-maun.md): 7 pages
+- [Surah 108: Al-Kawthar](108-al-kawthar.md): 3 pages
+- [Surah 109: Al-Kafirun](109-al-kafirun.md): 6 pages
+- [Surah 110: An-Nasr](110-an-nasr.md): 3 pages
+- [Surah 111: Al-Masad](111-al-masad.md): 5 pages
+- [Surah 112: Al-Ikhlas](112-al-ikhlas.md): 4 pages
+- [Surah 113: Al-Falaq](113-al-falaq.md): 5 pages
+- [Surah 114: An-Nas](114-an-nas.md): 6 pages

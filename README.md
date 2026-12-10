@@ -12,7 +12,7 @@ except the removal of repeated text.
 | [Bayan al-Qur'an (Urdu)](books/bayan-quran/) بیان القرآن | Ashraf Ali Thanwi | 1943 | 2569 | typed text (equranlibrary.com) |
 | [Tafsir-e-Usmani (Urdu)](books/tafsir-usmani/) تفسیر عثمانی | Shabbir Ahmad Usmani | 1949 | 5094 | typed text (equranlibrary.com) |
 | [Tafsir Haqqani (Urdu)](books/tafsir-haqqani/) تفسیر حقانی | Abdul Haq Haqqani Dehlawi | 1917 | 1601 | typed text (equranlibrary.com) |
-| [Kashf al-Rahman (Urdu)](books/kashf-rahman/) کشف الرحمٰن | Ahmad Saeed Dehlawi | 1959 | 2722 | typed text (equranlibrary.com) |
+| [Kashf al-Rahman (Urdu)](books/kashf-rahman/) کشف الرحمٰن | Ahmad Saeed Dehlawi | 1959 | 6002 | typed text (equranlibrary.com) |
 | [Imdad al-Fatawa](books/imdad-fatawa/) امداد الفتاویٰ | Ashraf Ali Thanwi | 1943 | 3 | OCR of the archive.org scans |
 
 ## Layout
